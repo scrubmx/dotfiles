@@ -123,7 +123,10 @@ yabai -m rule --add app="^System Information$" manage=off
 yabai -m rule --add app="^System Settings$" manage=off
 yabai -m rule --add app="^TablePlus$" title="^Connection\.\.\.$" manage=off
 yabai -m rule --add app="^Transmit$" manage=off
+yabai -m rule --add app"^TurboFieldfareMac$" manage=off
+yabai -m rule --add app="^VLC$" manage=off
 yabai -m rule --add app="^Vitamin-R 4$" manage=off
+yabai -m rule --add app="^Wispr Flow$" manage=off
 yabai -m rule --add app="^zoom.us$" manage=off
 
 # yabai -m signal --add event=window_created app="^Brave Browser$" action='yabai -m window $YABAI_WINDOW_ID --warp first'
@@ -154,9 +157,9 @@ yabai -m signal --add event=window_created app="^Ghostty$" action='
 yabai -m rule --add app="^Cursor$" title="^Cursor Agents$" manage=off grid=100:100:30:10:40:75
 yabai -m rule --add app="^Finder$" manage=off grid=100:100:38:20:25:45
 yabai -m rule --add app="^Insomnia$" manage=off grid=100:100:30:10:40:75
-yabai -m rule --add app="^Mail$" manage=off grid=100:100:30:10:40:75
+# yabai -m rule --add app="^Mail$" manage=off grid=100:100:30:10:40:75
 yabai -m rule --add app="^TablePlus$" manage=off grid=100:100:30:10:40:75
-yabai -m rule --add app="^WhatsApp$" manage=off grid=100:100:30:10:40:75
+# yabai -m rule --add app="^WhatsApp$" manage=off grid=100:100:30:10:40:75
 
 # Handle already-open windows after restarting the service
 yabai -m rule --apply
