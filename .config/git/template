@@ -1,34 +1,41 @@
-# If applied, this commit will... (50 characters)
+# If applied this commit will... Max 50 characters
 
 
-# Why was this commit made? Remember to wrap the body at 72 characters!
+# Explain why this change was necessary. Wrap the body at 72 characters!
 
 
-# Any references to tickets, articles, etc?
-
-
+# References to issues, tickets, articles, or documentation:
+# Refs: JIRA-23
+# Fixes: #45
+# Closes: #32
+# Link: https://example.com
+#
 # AI assistance disclosure:
-# Assisted-by: AGENT_NAME:MODEL_VERSION [SPECIALIZED_ANALYSIS_TOOLS]
+# Assisted-by: AGENT_NAME:MODEL_VERSION[-effort-LEVEL]
 #
-# Examples:
-# Assisted-by: ChatGPT:gpt-6.2-effort-high tsc eslint jest
-# Assisted-by: Claude-Code:claude-opus-5-5-effort-xhigh
-# Assisted-by: Claude:claude-opus-5-5
+# - Examples:
 # Assisted-by: Codex:gpt-6.2-effort-high
-# Assisted-by: Cursor:gpt-6.2-effort-high
-# Assisted-by: Cursor:codex-6.2-effort-xhigh
+# Assisted-by: Claude-Code:claude-opus-5-6-effort-xhigh
 #
-# Validation:
-# Tested-with: tsc eslint jest npm-audit
+# Authorship and contributions:
+# Co-authored-by: John Doe <john@example.com>
+# Co-authored-by: Claude Opus 5.6 <noreply@anthropic.com>
+# Co-authored-by: Codex Astra 6.3 <noreply@openai.com>
+# Suggested-by: John Doe <john@example.com>
+# Reported-by: John Doe <john@example.com>
 #
-# Human certification:
+# Validation and testing:
+# Tested-by: John Doe <john@example.com>
+# Tested-with: jest vitest
+# Checked-with: tsc eslint prettier npm-audit
+#
+# Review attribution:
+# Reviewed-by: John Doe <john@example.com>
+#
+# Contributor certification (DCO):
+# Prefer `git commit --signoff` to manually adding Signed-off-by
 # Signed-off-by: Jorge González <scrub.mx@gmail.com>
 #
-# Attribute to more than one author or on behalf of an organization:
-# Co-authored-by: John Doe <john@example.com>
-# Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>
-# Co-Authored-By: Cursor Agent <cursoragent@cursor.com>
-# Co-authored-by: Codex <noreply@openai.com>
-#
-# On-behalf-of: @example <info@example.com>
+# Organization representation:
+# On-behalf-of: @org <name@organization.com>
 # On-behalf-of: @laravel <cloud@laravel.com>
